@@ -50,18 +50,15 @@ typedef enum { CURSOR_UNDERLINE, CURSOR_VERTICAL, CURSOR_BOX } ITermCursorType;
     IBOutlet NSButton *focusFollowsMouse;
 	IBOutlet NSTextField *wordChars;
 	IBOutlet NSButton *enableBonjour;
-    IBOutlet NSButton *enableGrowl;
     IBOutlet NSButton *cmdSelection;
 	IBOutlet NSButton *maxVertically;
 	IBOutlet NSButton *useCompactLabel;
     IBOutlet NSButton *openBookmark;
     IBOutlet NSSlider *refreshRate;
 	IBOutlet NSButton *quitWhenAllWindowsClosed;
-    IBOutlet NSButton *checkUpdate;
 	IBOutlet NSMatrix *cursorType;
 	IBOutlet NSButton *useBorder;
 	IBOutlet NSButton *hideScrollbar;
-    IBOutlet NSButton *checkTestRelease;
 	
     NSUserDefaults *prefs;
 
@@ -74,7 +71,6 @@ typedef enum { CURSOR_UNDERLINE, CURSOR_VERTICAL, CURSOR_BOX } ITermCursorType;
     BOOL defaultOnlyWhenMoreTabs;
     BOOL defaultFocusFollowsMouse;
 	BOOL defaultEnableBonjour;
-	BOOL defaultEnableGrowl;
 	BOOL defaultCmdSelection;
 	BOOL defaultMaxVertically;
     BOOL defaultUseCompactLabel;
@@ -82,10 +78,8 @@ typedef enum { CURSOR_UNDERLINE, CURSOR_VERTICAL, CURSOR_BOX } ITermCursorType;
     int  defaultRefreshRate;
 	NSString *defaultWordChars;
     BOOL defaultQuitWhenAllWindowsClosed;
-	BOOL defaultCheckUpdate;
 	BOOL defaultUseBorder;
 	BOOL defaultHideScrollbar;
-	BOOL defaultCheckTestRelease;
 	ITermCursorType defaultCursorType;
 	
 	// url handler stuff
@@ -118,7 +112,6 @@ typedef enum { CURSOR_UNDERLINE, CURSOR_VERTICAL, CURSOR_BOX } ITermCursorType;
 - (BOOL) onlyWhenMoreTabs;
 - (BOOL) focusFollowsMouse;
 - (BOOL) enableBonjour;
-- (BOOL) enableGrowl;
 - (BOOL) cmdSelection;
 - (BOOL) maxVertically;
 - (BOOL) useCompactLabel;
@@ -128,7 +121,6 @@ typedef enum { CURSOR_UNDERLINE, CURSOR_VERTICAL, CURSOR_BOX } ITermCursorType;
 - (int)  refreshRate;
 - (NSString *) wordChars;
 - (BOOL) quitWhenAllWindowsClosed;
-- (BOOL) checkTestRelease;
 - (ITermCursorType) cursorType;
 - (TreeNode *) handlerBookmarkForURL:(NSString *)url;
 

@@ -1112,7 +1112,6 @@ static NSImage *warningImage;
     // set up the rest of the preferences
     [SCREEN setPlayBellFlag: ![terminalProfileMgr silenceBellForProfile: terminalProfile]];
 	[SCREEN setShowBellFlag: [terminalProfileMgr showBellForProfile: terminalProfile]];
-	[SCREEN setGrowlFlag: [terminalProfileMgr growlForProfile: terminalProfile]];
 	[SCREEN setBlinkingCursor: [terminalProfileMgr blinkCursorForProfile: terminalProfile]];
 	[TEXTVIEW setBlinkingCursor: [terminalProfileMgr blinkCursorForProfile: terminalProfile]];
     [self setEncoding: [terminalProfileMgr encodingForProfile: terminalProfile]];

@@ -972,16 +972,6 @@ static __inline__ screen_char_t *incrementLinePointer(screen_char_t *buf_start, 
 		}
 		break;
 
-	// Our iTerm specific codes  
-#if 0
-    case ITERM_GROWL:
-        if (GROWL) {
-            [gd growlNotify:NSLocalizedStringFromTableInBundle(@"Alert",@"iTerm", [NSBundle bundleForClass: [self class]], @"Growl Alerts")
-            withDescription:[NSString stringWithFormat:@"Session %@ #%d: %@", [SESSION name], [SESSION realObjectCount], token.u.string]
-            andNotification:@"Customized Message"];
-        }
-        break;
-#endif
         
     default:
 		/*NSLog(@"%s(%d): bug?? token.type = %d", 
@@ -1964,15 +1954,6 @@ static __inline__ screen_char_t *incrementLinePointer(screen_char_t *buf_start, 
 	{
 		[SESSION setBell:YES];
 	}
-}
-
-- (void)setGrowlFlag:(BOOL)flag
-{
-#if DEBUG_METHOD_TRACE
-    NSLog(@"%s(%d):+[VT100Screen setGrowlFlag:%s]",
-		  __FILE__, __LINE__, flag == YES ? "YES" : "NO");
-#endif
-    GROWL = flag;
 }
 
 - (void)deviceReport:(VT100TCC)token

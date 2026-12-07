@@ -67,9 +67,9 @@
 											<object class="NSButton" id="251653948">
 												<reference key="NSNextResponder" ref="558013919"/>
 												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{18, 131}, {154, 18}}</string>
+												<string key="NSFrame">{{18, 153}, {154, 18}}</string>
 												<reference key="NSSuperview" ref="558013919"/>
-												<reference key="NSNextKeyView" ref="790902597"/>
+												<reference key="NSNextKeyView" ref="222072709"/>
 												<bool key="NSEnabled">YES</bool>
 												<object class="NSButtonCell" key="NSCell" id="688409578">
 													<int key="NSCellFlags">67239424</int>
@@ -90,29 +90,6 @@
 													<object class="NSButtonImageSource" key="NSAlternateImage" id="573748959">
 														<string key="NSImageName">NSSwitch</string>
 													</object>
-													<string key="NSAlternateContents"/>
-													<string key="NSKeyEquivalent"/>
-													<int key="NSPeriodicDelay">200</int>
-													<int key="NSPeriodicInterval">25</int>
-												</object>
-											</object>
-											<object class="NSButton" id="12109862">
-												<reference key="NSNextResponder" ref="558013919"/>
-												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{18, 153}, {188, 18}}</string>
-												<reference key="NSSuperview" ref="558013919"/>
-												<reference key="NSNextKeyView" ref="251653948"/>
-												<bool key="NSEnabled">YES</bool>
-												<object class="NSButtonCell" key="NSCell" id="944389877">
-													<int key="NSCellFlags">67239424</int>
-													<int key="NSCellFlags2">0</int>
-													<string key="NSContents">Enable Growl notifications</string>
-													<reference key="NSSupport" ref="966507434"/>
-													<reference key="NSControlView" ref="12109862"/>
-													<int key="NSButtonFlags">1211912703</int>
-													<int key="NSButtonFlags2">2</int>
-													<reference key="NSNormalImage" ref="250842918"/>
-													<reference key="NSAlternateImage" ref="573748959"/>
 													<string key="NSAlternateContents"/>
 													<string key="NSKeyEquivalent"/>
 													<int key="NSPeriodicDelay">200</int>
@@ -222,7 +199,7 @@
 											<object class="NSButton" id="222072709">
 												<reference key="NSNextResponder" ref="558013919"/>
 												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{18, 65}, {249, 18}}</string>
+												<string key="NSFrame">{{18, 131}, {249, 18}}</string>
 												<reference key="NSSuperview" ref="558013919"/>
 												<reference key="NSNextKeyView" ref="870570909"/>
 												<bool key="NSEnabled">YES</bool>
@@ -242,55 +219,10 @@
 													<int key="NSPeriodicInterval">25</int>
 												</object>
 											</object>
-											<object class="NSButton" id="790902597">
-												<reference key="NSNextResponder" ref="558013919"/>
-												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{18, 109}, {287, 18}}</string>
-												<reference key="NSSuperview" ref="558013919"/>
-												<reference key="NSNextKeyView" ref="222072709"/>
-												<bool key="NSEnabled">YES</bool>
-												<object class="NSButtonCell" key="NSCell" id="852546834">
-													<int key="NSCellFlags">67239424</int>
-													<int key="NSCellFlags2">0</int>
-													<string key="NSContents">Check for updates automatically</string>
-													<reference key="NSSupport" ref="966507434"/>
-													<reference key="NSControlView" ref="790902597"/>
-													<int key="NSButtonFlags">1211912703</int>
-													<int key="NSButtonFlags2">2</int>
-													<reference key="NSNormalImage" ref="250842918"/>
-													<reference key="NSAlternateImage" ref="573748959"/>
-													<string key="NSAlternateContents"/>
-													<string key="NSKeyEquivalent"/>
-													<int key="NSPeriodicDelay">200</int>
-													<int key="NSPeriodicInterval">25</int>
-												</object>
-											</object>
-											<object class="NSButton" id="881290547">
-												<reference key="NSNextResponder" ref="558013919"/>
-												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{18, 87}, {229, 18}}</string>
-												<reference key="NSSuperview" ref="558013919"/>
-												<bool key="NSEnabled">YES</bool>
-												<object class="NSButtonCell" key="NSCell" id="1048568111">
-													<int key="NSCellFlags">67239424</int>
-													<int key="NSCellFlags2">0</int>
-													<string key="NSContents">Prompt for test-release updates.</string>
-													<reference key="NSSupport" ref="966507434"/>
-													<reference key="NSControlView" ref="881290547"/>
-													<int key="NSButtonFlags">1211912703</int>
-													<int key="NSButtonFlags2">2</int>
-													<reference key="NSNormalImage" ref="250842918"/>
-													<reference key="NSAlternateImage" ref="573748959"/>
-													<string key="NSAlternateContents"/>
-													<string key="NSKeyEquivalent"/>
-													<int key="NSPeriodicDelay">200</int>
-													<int key="NSPeriodicInterval">25</int>
-												</object>
-											</object>
 										</object>
 										<string key="NSFrame">{{10, 33}, {381, 185}}</string>
 										<reference key="NSSuperview" ref="560294543"/>
-										<reference key="NSNextKeyView" ref="12109862"/>
+										<reference key="NSNextKeyView" ref="251653948"/>
 									</object>
 									<string key="NSLabel">General</string>
 									<reference key="NSColor" ref="303715562"/>
@@ -1318,14 +1250,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 				</object>
 				<object class="IBConnectionRecord">
 					<object class="IBOutletConnection" key="connection">
-						<string key="label">enableGrowl</string>
-						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="12109862"/>
-					</object>
-					<int key="connectionID">1626</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBOutletConnection" key="connection">
 						<string key="label">selectionCopiesText</string>
 						<reference key="source" ref="155244235"/>
 						<reference key="destination" ref="518233037"/>
@@ -1432,25 +1356,9 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<object class="IBActionConnection" key="connection">
 						<string key="label">settingChanged:</string>
 						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="12109862"/>
-					</object>
-					<int key="connectionID">1746</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBActionConnection" key="connection">
-						<string key="label">settingChanged:</string>
-						<reference key="source" ref="155244235"/>
 						<reference key="destination" ref="251653948"/>
 					</object>
 					<int key="connectionID">1747</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBActionConnection" key="connection">
-						<string key="label">settingChanged:</string>
-						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="790902597"/>
-					</object>
-					<int key="connectionID">1748</int>
 				</object>
 				<object class="IBConnectionRecord">
 					<object class="IBActionConnection" key="connection">
@@ -1680,30 +1588,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<object class="IBActionConnection" key="connection">
 						<string key="label">settingChanged:</string>
 						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="881290547"/>
-					</object>
-					<int key="connectionID">1833</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBOutletConnection" key="connection">
-						<string key="label">checkUpdate</string>
-						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="790902597"/>
-					</object>
-					<int key="connectionID">1834</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBOutletConnection" key="connection">
-						<string key="label">checkTestRelease</string>
-						<reference key="source" ref="155244235"/>
-						<reference key="destination" ref="881290547"/>
-					</object>
-					<int key="connectionID">1835</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBActionConnection" key="connection">
-						<string key="label">settingChanged:</string>
-						<reference key="source" ref="155244235"/>
 						<reference key="destination" ref="669427107"/>
 					</object>
 					<int key="connectionID">1876</int>
@@ -1802,14 +1686,11 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<object class="NSMutableArray" key="children">
 							<bool key="EncodedWithXMLCoder">YES</bool>
 							<reference ref="251653948"/>
-							<reference ref="12109862"/>
 							<reference ref="955796788"/>
 							<reference ref="870570909"/>
 							<reference ref="917951915"/>
 							<reference ref="23368294"/>
 							<reference ref="222072709"/>
-							<reference ref="790902597"/>
-							<reference ref="881290547"/>
 						</object>
 						<reference key="parent" ref="163603654"/>
 					</object>
@@ -1819,15 +1700,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<object class="NSMutableArray" key="children">
 							<bool key="EncodedWithXMLCoder">YES</bool>
 							<reference ref="688409578"/>
-						</object>
-						<reference key="parent" ref="558013919"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">1625</int>
-						<reference key="object" ref="12109862"/>
-						<object class="NSMutableArray" key="children">
-							<bool key="EncodedWithXMLCoder">YES</bool>
-							<reference ref="944389877"/>
 						</object>
 						<reference key="parent" ref="558013919"/>
 					</object>
@@ -1873,24 +1745,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<object class="NSMutableArray" key="children">
 							<bool key="EncodedWithXMLCoder">YES</bool>
 							<reference ref="717517116"/>
-						</object>
-						<reference key="parent" ref="558013919"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">1723</int>
-						<reference key="object" ref="790902597"/>
-						<object class="NSMutableArray" key="children">
-							<bool key="EncodedWithXMLCoder">YES</bool>
-							<reference ref="852546834"/>
-						</object>
-						<reference key="parent" ref="558013919"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">1831</int>
-						<reference key="object" ref="881290547"/>
-						<object class="NSMutableArray" key="children">
-							<bool key="EncodedWithXMLCoder">YES</bool>
-							<reference ref="1048568111"/>
 						</object>
 						<reference key="parent" ref="558013919"/>
 					</object>
@@ -2275,11 +2129,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<reference key="parent" ref="251653948"/>
 					</object>
 					<object class="IBObjectRecord">
-						<int key="objectID">1882</int>
-						<reference key="object" ref="944389877"/>
-						<reference key="parent" ref="12109862"/>
-					</object>
-					<object class="IBObjectRecord">
 						<int key="objectID">1883</int>
 						<reference key="object" ref="688194975"/>
 						<reference key="parent" ref="955796788"/>
@@ -2303,16 +2152,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<int key="objectID">1887</int>
 						<reference key="object" ref="717517116"/>
 						<reference key="parent" ref="222072709"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">1888</int>
-						<reference key="object" ref="852546834"/>
-						<reference key="parent" ref="790902597"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">1889</int>
-						<reference key="object" ref="1048568111"/>
-						<reference key="parent" ref="881290547"/>
 					</object>
 					<object class="IBObjectRecord">
 						<int key="objectID">1890</int>
@@ -2531,8 +2370,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<string>-3.ImportedFromIB2</string>
 					<string>1590.IBPluginDependency</string>
 					<string>1590.ImportedFromIB2</string>
-					<string>1625.IBPluginDependency</string>
-					<string>1625.ImportedFromIB2</string>
 					<string>1638.IBPluginDependency</string>
 					<string>1638.ImportedFromIB2</string>
 					<string>1639.IBPluginDependency</string>
@@ -2599,8 +2436,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<string>1719.ImportedFromIB2</string>
 					<string>1721.IBPluginDependency</string>
 					<string>1721.ImportedFromIB2</string>
-					<string>1723.IBPluginDependency</string>
-					<string>1723.ImportedFromIB2</string>
 					<string>1765.IBPluginDependency</string>
 					<string>1765.ImportedFromIB2</string>
 					<string>1766.IBPluginDependency</string>
@@ -2639,19 +2474,14 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<string>1824.ImportedFromIB2</string>
 					<string>1827.IBPluginDependency</string>
 					<string>1827.ImportedFromIB2</string>
-					<string>1831.IBPluginDependency</string>
-					<string>1831.ImportedFromIB2</string>
 					<string>1874.IBPluginDependency</string>
 					<string>1874.ImportedFromIB2</string>
 					<string>1881.IBPluginDependency</string>
-					<string>1882.IBPluginDependency</string>
 					<string>1883.IBPluginDependency</string>
 					<string>1884.IBPluginDependency</string>
 					<string>1885.IBPluginDependency</string>
 					<string>1886.IBPluginDependency</string>
 					<string>1887.IBPluginDependency</string>
-					<string>1888.IBPluginDependency</string>
-					<string>1889.IBPluginDependency</string>
 					<string>1890.IBPluginDependency</string>
 					<string>1891.IBPluginDependency</string>
 					<string>1892.IBPluginDependency</string>
@@ -2816,15 +2646,6 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<reference ref="5"/>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<reference ref="5"/>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<reference ref="5"/>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<reference ref="5"/>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
@@ -2934,12 +2755,9 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<bool key="EncodedWithXMLCoder">YES</bool>
 						<object class="NSMutableArray" key="dict.sortedKeys">
 							<bool key="EncodedWithXMLCoder">YES</bool>
-							<string>checkTestRelease</string>
-							<string>checkUpdate</string>
 							<string>cmdSelection</string>
 							<string>cursorType</string>
 							<string>enableBonjour</string>
-							<string>enableGrowl</string>
 							<string>focusFollowsMouse</string>
 							<string>hideScrollbar</string>
 							<string>hideTab</string>
@@ -2962,10 +2780,7 @@ AAMAAAABAAEAAAFTAAMAAAAEAAAFwgAAAAAACAAIAAgACAABAAEAAQABA</bytes>
 						<object class="NSMutableArray" key="dict.values">
 							<bool key="EncodedWithXMLCoder">YES</bool>
 							<string>NSButton</string>
-							<string>NSButton</string>
-							<string>NSButton</string>
 							<string>NSMatrix</string>
-							<string>NSButton</string>
 							<string>NSButton</string>
 							<string>NSButton</string>
 							<string>NSButton</string>
