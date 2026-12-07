@@ -57,7 +57,7 @@ void translate(screen_char_t *s, int len)
 {
     int i;
 	
-    for(i=0;i<len;i++) s[i].ch = charmap[(int)(s[i].ch)];	
+    for(i=0;i<len;i++) s[i].ch = dec_special_graphic(s[i].ch);
 }
 
 /* pad the source string whenever double width character appears */
