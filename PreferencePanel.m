@@ -152,10 +152,6 @@ static NSString *NoHandler = @"<No Handler>";
 	defaultUseBorder = [prefs objectForKey:@"UseBorder"]?[[prefs objectForKey:@"UseBorder"] boolValue]: NO;
 	defaultHideScrollbar = [prefs objectForKey:@"HideScrollbar"]?[[prefs objectForKey:@"HideScrollbar"] boolValue]: NO;
 	defaultCheckTestRelease = [prefs objectForKey:@"CheckTestRelease"]?[[prefs objectForKey:@"CheckTestRelease"] boolValue]: YES;
-	NSString *appCast = defaultCheckTestRelease ?
-		[[NSBundle mainBundle] objectForInfoDictionaryKey:@"SUFeedURLForTesting"] :
-		[[NSBundle mainBundle] objectForInfoDictionaryKey:@"SUFeedURLForFinal"];
-	[[NSUserDefaults standardUserDefaults] setObject:appCast forKey:@"SUFeedURL"];
 
 	NSArray *urlArray;
 	NSDictionary *tempDict = [prefs objectForKey:@"URLHandlers"];
@@ -310,15 +306,7 @@ static NSString *NoHandler = @"<No Handler>";
         defaultQuitWhenAllWindowsClosed = ([quitWhenAllWindowsClosed state] == NSOnState);
         defaultCheckUpdate = ([checkUpdate state] == NSOnState);
         
-		if (defaultCheckTestRelease != ([checkTestRelease state] == NSOnState)) {
-		
-			defaultCheckTestRelease = ([checkTestRelease state] == NSOnState);
-
-			NSString *appCast = defaultCheckTestRelease ?
-				[[NSBundle mainBundle] objectForInfoDictionaryKey:@"SUFeedURLForTesting"] : 
-				[[NSBundle mainBundle] objectForInfoDictionaryKey:@"SUFeedURLForFinal"];
-			[[NSUserDefaults standardUserDefaults] setObject: appCast forKey:@"SUFeedURL"];
-		}
+		defaultCheckTestRelease = ([checkTestRelease state] == NSOnState);
 	}
 }
 

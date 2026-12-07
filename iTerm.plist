@@ -173,12 +173,6 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>iTermApplication</string>
-	<key>SUPublicDSAKeyFile</key>
-	<string>dsa_pub.pem</string>
-	<key>SUFeedURLForTesting</key>
-	<string>http://iterm.sourceforge.net/appcasts/b/testing.xml</string>
-	<key>SUFeedURLForFinal</key>
-	<string>http://iterm.sourceforge.net/appcasts/b/final.xml</string>
 	<key>SmartCrashReports_CompanyName</key>
 	<string>iTerm</string>
 	<key>SmartCrashReports_EmailTicket</key>
