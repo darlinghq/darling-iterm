@@ -51,14 +51,12 @@ These are part of the iTerm trunk and are distributed by it under the project's 
 Images (`images/`, `iTerm.icns`) and the help pages have no notices either and are taken to be project artwork under the
 project's license.
 
-## UNRESOLVED: `Headers/iTerm/charmaps.h`
+## `Headers/iTerm/charmaps.h`
 
-The file's only notice is the comment "straight from linux/drivers/char/consolemap.c, GNU GPL:ed". It is a table of the
-Unicode code points for the VT100 line-drawing character set. The Linux kernel is licensed under GPL-2.0 only; the version
-of that file at the time, and whether the table is copyrightable at all (it is the standard DEC Special Graphics to Unicode
-correspondence), have not been established. If that file is GPL-2.0-only it is not compatible with distributing this package
-under GPL-2.0-or-later or alongside GPL-3.0 code. This needs a decision by the maintainers before this package is shipped;
-the table could be regenerated from the public DEC / Unicode correspondence.
+The original file was a table taken from Linux (`drivers/char/consolemap.c`, "GNU GPL:ed"), whose license version could
+not be established. It has been replaced by our own table of the VT100's DEC Special Graphics set, written from the VT100
+User Guide's table of special graphics characters and the Unicode characters for them (GPL-2.0-or-later). It maps every
+character exactly as the old table did.
 
 ## Removed
 
