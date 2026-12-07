@@ -1288,7 +1288,7 @@
 		BOOL equal = YES;
 		equal = [_overflowPopUpButton menu] && [[_overflowPopUpButton menu] numberOfItems ] == [overflowMenu numberOfItems];
 		for (i = 0; equal && i < [overflowMenu numberOfItems]; i++) {
-			id <NSMenuItem> currentItem = [[_overflowPopUpButton menu] itemAtIndex:i], newItem = [overflowMenu itemAtIndex:i];
+			NSMenuItem *currentItem = [[_overflowPopUpButton menu] itemAtIndex:i], *newItem = [overflowMenu itemAtIndex:i];
 			if (([newItem state] != [currentItem state]) ||
 					([[newItem title] compare:[currentItem title]] != NSOrderedSame) ||
 					([newItem image] != [currentItem image])) {
@@ -1758,7 +1758,7 @@
 #pragma mark -
 #pragma mark Menu Validation
 
-- (BOOL)validateMenuItem:(id <NSMenuItem>)sender
+- (BOOL)validateMenuItem:(NSMenuItem *)sender
 {
 	return [[self delegate] respondsToSelector:@selector(tabView:validateOverflowMenuItem:forTabViewItem:)] ?
     [[self delegate] tabView:[self tabView] validateOverflowMenuItem:sender forTabViewItem:[sender representedObject]] : YES;
