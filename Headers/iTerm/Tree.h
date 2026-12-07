@@ -66,8 +66,8 @@
 - (void)removeChild:(TreeNode*)child;
 - (void)removeFromParent;
 
-- (int)indexOfChild:(TreeNode*)child;
-- (int)indexOfChildIdenticalTo:(TreeNode*)child;
+- (NSUInteger)indexOfChild:(TreeNode*)child;
+- (NSUInteger)indexOfChildIdenticalTo:(TreeNode*)child;
 
 - (int)numberOfChildren;
 - (NSArray*)children;

@@ -232,7 +232,7 @@
 }
 
 - (void)removeChild:(TreeNode*)child {
-    int index = [self indexOfChild: child];
+    NSUInteger index = [self indexOfChild: child];
     if (index!=NSNotFound) {
         [self _removeChildrenIdenticalTo: [NSArray arrayWithObject: [self childAtIndex:index]]];
     }
@@ -242,11 +242,11 @@
     [[self nodeParent] removeChild:self];
 }
 
-- (int)indexOfChild:(TreeNode*)child {
+- (NSUInteger)indexOfChild:(TreeNode*)child {
     return [nodeChildren indexOfObject:child];
 }
 
-- (int)indexOfChildIdenticalTo:(TreeNode*)child {
+- (NSUInteger)indexOfChildIdenticalTo:(TreeNode*)child {
     return [nodeChildren indexOfObjectIdenticalTo:child];
 }
 
