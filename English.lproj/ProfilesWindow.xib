@@ -809,7 +809,7 @@
 												<int key="NSvFlags">256</int>
 												<string key="NSFrame">{{227, 225}, {170, 18}}</string>
 												<reference key="NSSuperview" ref="298237870"/>
-												<reference key="NSNextKeyView" ref="609895697"/>
+												<reference key="NSNextKeyView" ref="404350136"/>
 												<bool key="NSEnabled">YES</bool>
 												<object class="NSButtonCell" key="NSCell" id="119091048">
 													<int key="NSCellFlags">67239424</int>
@@ -817,28 +817,6 @@
 													<string key="NSContents">Visual Bell</string>
 													<reference key="NSSupport" ref="839972916"/>
 													<reference key="NSControlView" ref="622945755"/>
-													<int key="NSButtonFlags">1211912703</int>
-													<int key="NSButtonFlags2">2</int>
-													<reference key="NSAlternateImage" ref="117792378"/>
-													<string key="NSAlternateContents"/>
-													<string key="NSKeyEquivalent"/>
-													<int key="NSPeriodicDelay">200</int>
-													<int key="NSPeriodicInterval">25</int>
-												</object>
-											</object>
-											<object class="NSButton" id="609895697">
-												<reference key="NSNextResponder" ref="298237870"/>
-												<int key="NSvFlags">256</int>
-												<string key="NSFrame">{{45, 201}, {188, 18}}</string>
-												<reference key="NSSuperview" ref="298237870"/>
-												<reference key="NSNextKeyView" ref="404350136"/>
-												<bool key="NSEnabled">YES</bool>
-												<object class="NSButtonCell" key="NSCell" id="207823158">
-													<int key="NSCellFlags">67239424</int>
-													<int key="NSCellFlags2">0</int>
-													<string key="NSContents">Enable Growl Notifications</string>
-													<reference key="NSSupport" ref="839972916"/>
-													<reference key="NSControlView" ref="609895697"/>
 													<int key="NSButtonFlags">1211912703</int>
 													<int key="NSButtonFlags2">2</int>
 													<reference key="NSAlternateImage" ref="117792378"/>
@@ -4179,14 +4157,6 @@
 				</object>
 				<object class="IBConnectionRecord">
 					<object class="IBOutletConnection" key="connection">
-						<string key="label">terminalEnableGrowl</string>
-						<reference key="source" ref="544457509"/>
-						<reference key="destination" ref="609895697"/>
-					</object>
-					<int key="connectionID">301</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBOutletConnection" key="connection">
 						<string key="label">terminalCloseOnSessionEnd</string>
 						<reference key="source" ref="544457509"/>
 						<reference key="destination" ref="295722179"/>
@@ -4528,14 +4498,6 @@
 						<reference key="destination" ref="622945755"/>
 					</object>
 					<int key="connectionID">352</int>
-				</object>
-				<object class="IBConnectionRecord">
-					<object class="IBActionConnection" key="connection">
-						<string key="label">terminalSetEnableGrowl:</string>
-						<reference key="source" ref="544457509"/>
-						<reference key="destination" ref="609895697"/>
-					</object>
-					<int key="connectionID">353</int>
 				</object>
 				<object class="IBConnectionRecord">
 					<object class="IBActionConnection" key="connection">
@@ -5182,7 +5144,6 @@
 							<reference ref="622945755"/>
 							<reference ref="77108998"/>
 							<reference ref="334478066"/>
-							<reference ref="609895697"/>
 							<reference ref="907863282"/>
 							<reference ref="194383401"/>
 							<reference ref="541499764"/>
@@ -5273,15 +5234,6 @@
 						<object class="NSMutableArray" key="children">
 							<bool key="EncodedWithXMLCoder">YES</bool>
 							<reference ref="904232238"/>
-						</object>
-						<reference key="parent" ref="298237870"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">109</int>
-						<reference key="object" ref="609895697"/>
-						<object class="NSMutableArray" key="children">
-							<bool key="EncodedWithXMLCoder">YES</bool>
-							<reference ref="207823158"/>
 						</object>
 						<reference key="parent" ref="298237870"/>
 					</object>
@@ -5877,11 +5829,6 @@
 						<int key="objectID">595</int>
 						<reference key="object" ref="904232238"/>
 						<reference key="parent" ref="334478066"/>
-					</object>
-					<object class="IBObjectRecord">
-						<int key="objectID">596</int>
-						<reference key="object" ref="207823158"/>
-						<reference key="parent" ref="609895697"/>
 					</object>
 					<object class="IBObjectRecord">
 						<int key="objectID">597</int>
@@ -7089,8 +7036,6 @@
 					<string>100.ImportedFromIB2</string>
 					<string>101.IBPluginDependency</string>
 					<string>101.ImportedFromIB2</string>
-					<string>109.IBPluginDependency</string>
-					<string>109.ImportedFromIB2</string>
 					<string>11.IBPluginDependency</string>
 					<string>11.ImportedFromIB2</string>
 					<string>110.IBPluginDependency</string>
@@ -7482,7 +7427,6 @@
 					<string>593.IBPluginDependency</string>
 					<string>594.IBPluginDependency</string>
 					<string>595.IBPluginDependency</string>
-					<string>596.IBPluginDependency</string>
 					<string>597.IBPluginDependency</string>
 					<string>598.IBPluginDependency</string>
 					<string>599.IBPluginDependency</string>
@@ -7645,8 +7589,6 @@
 					<reference ref="5"/>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<reference ref="5"/>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
-					<reference ref="5"/>
 					<reference ref="5"/>
 					<reference ref="5"/>
 					<string>{213, 107}</string>
@@ -8012,7 +7954,6 @@
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<reference ref="5"/>
-					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
 					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
@@ -8230,7 +8171,6 @@
 							<string>terminalSetBlink:</string>
 							<string>terminalSetCloseOnSessionEnd:</string>
 							<string>terminalSetDoubleWidth:</string>
-							<string>terminalSetEnableGrowl:</string>
 							<string>terminalSetEncoding:</string>
 							<string>terminalSetNoResizing:</string>
 							<string>terminalSetSendIdleChar:</string>
@@ -8241,7 +8181,6 @@
 						</object>
 						<object class="NSMutableArray" key="dict.values">
 							<bool key="EncodedWithXMLCoder">YES</bool>
-							<string>id</string>
 							<string>id</string>
 							<string>id</string>
 							<string>id</string>
@@ -8342,7 +8281,6 @@
 							<string>terminalBlink</string>
 							<string>terminalCloseOnSessionEnd</string>
 							<string>terminalDoubleWidth</string>
-							<string>terminalEnableGrowl</string>
 							<string>terminalEncoding</string>
 							<string>terminalIdleChar</string>
 							<string>terminalNoResizing</string>
@@ -8412,7 +8350,6 @@
 							<string>NSTextField</string>
 							<string>NSOutlineView</string>
 							<string>NSTabView</string>
-							<string>NSButton</string>
 							<string>NSButton</string>
 							<string>NSButton</string>
 							<string>NSButton</string>

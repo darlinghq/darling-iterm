@@ -138,7 +138,6 @@ static NSString *NoHandler = @"<No Handler>";
     defaultOnlyWhenMoreTabs = [prefs objectForKey:@"OnlyWhenMoreTabs"]?[[prefs objectForKey:@"OnlyWhenMoreTabs"] boolValue]: NO;
     defaultFocusFollowsMouse = [prefs objectForKey:@"FocusFollowsMouse"]?[[prefs objectForKey:@"FocusFollowsMouse"] boolValue]: NO;
 	defaultEnableBonjour = [prefs objectForKey:@"EnableRendezvous"]?[[prefs objectForKey:@"EnableRendezvous"] boolValue]: YES;
-	defaultEnableGrowl = [prefs objectForKey:@"EnableGrowl"]?[[prefs objectForKey:@"EnableGrowl"] boolValue]: NO;
 	defaultCmdSelection = [prefs objectForKey:@"CommandSelection"]?[[prefs objectForKey:@"CommandSelection"] boolValue]: YES;
 	defaultMaxVertically = [prefs objectForKey:@"MaxVertically"]?[[prefs objectForKey:@"MaxVertically"] boolValue]: YES;
 	defaultUseCompactLabel = [prefs objectForKey:@"UseCompactLabel"]?[[prefs objectForKey:@"UseCompactLabel"] boolValue]: YES;
@@ -148,10 +147,8 @@ static NSString *NoHandler = @"<No Handler>";
     defaultOpenBookmark = [prefs objectForKey:@"OpenBookmark"]?[[prefs objectForKey:@"OpenBookmark"] boolValue]: NO;
 	defaultQuitWhenAllWindowsClosed = [prefs objectForKey:@"QuitWhenAllWindowsClosed"]?[[prefs objectForKey:@"QuitWhenAllWindowsClosed"] boolValue]: NO;
 	defaultCursorType=[prefs objectForKey:@"CursorType"]?[prefs integerForKey:@"CursorType"]:2;
-	defaultCheckUpdate = [prefs objectForKey:@"SUEnableAutomaticChecks"]?[[prefs objectForKey:@"SUEnableAutomaticChecks"] boolValue]: YES;
 	defaultUseBorder = [prefs objectForKey:@"UseBorder"]?[[prefs objectForKey:@"UseBorder"] boolValue]: NO;
 	defaultHideScrollbar = [prefs objectForKey:@"HideScrollbar"]?[[prefs objectForKey:@"HideScrollbar"] boolValue]: NO;
-	defaultCheckTestRelease = [prefs objectForKey:@"CheckTestRelease"]?[[prefs objectForKey:@"CheckTestRelease"] boolValue]: YES;
 
 	NSArray *urlArray;
 	NSDictionary *tempDict = [prefs objectForKey:@"URLHandlers"];
@@ -193,7 +190,6 @@ static NSString *NoHandler = @"<No Handler>";
     [prefs setBool:defaultOnlyWhenMoreTabs forKey:@"OnlyWhenMoreTabs"];
     [prefs setBool:defaultFocusFollowsMouse forKey:@"FocusFollowsMouse"];
 	[prefs setBool:defaultEnableBonjour forKey:@"EnableRendezvous"];
-	[prefs setBool:defaultEnableGrowl forKey:@"EnableGrowl"];
 	[prefs setBool:defaultCmdSelection forKey:@"CommandSelection"];
 	[prefs setBool:defaultMaxVertically forKey:@"MaxVertically"];
 	[prefs setBool:defaultUseCompactLabel forKey:@"UseCompactLabel"];
@@ -205,11 +201,9 @@ static NSString *NoHandler = @"<No Handler>";
 	[prefs setObject: [[iTermTerminalProfileMgr singleInstance] profiles] forKey: @"Terminals"];
 	[prefs setObject: [[ITAddressBookMgr sharedInstance] bookmarks] forKey: @"Bookmarks"];
 	[prefs setBool:defaultQuitWhenAllWindowsClosed forKey:@"QuitWhenAllWindowsClosed"];
-	[prefs setBool:defaultCheckUpdate forKey:@"SUEnableAutomaticChecks"];
 	[prefs setInteger:defaultCursorType forKey:@"CursorType"];
 	[prefs setBool:defaultUseBorder forKey:@"UseBorder"];
 	[prefs setBool:defaultHideScrollbar forKey:@"HideScrollbar"];
-	[prefs setBool:defaultCheckTestRelease forKey:@"CheckTestRelease"];
 	
 	// save the handlers by converting the bookmark into an index
 	NSMutableDictionary *tempDict = [[NSMutableDictionary alloc] init];
@@ -245,7 +239,6 @@ static NSString *NoHandler = @"<No Handler>";
 	[onlyWhenMoreTabs setEnabled: defaultPromptOnClose];
 	[focusFollowsMouse setState: defaultFocusFollowsMouse?NSOnState:NSOffState];
 	[enableBonjour setState: defaultEnableBonjour?NSOnState:NSOffState];
-	[enableGrowl setState: defaultEnableGrowl?NSOnState:NSOffState];
 	[cmdSelection setState: defaultCmdSelection?NSOnState:NSOffState];
 	[maxVertically setState: defaultMaxVertically?NSOnState:NSOffState];
 	[useCompactLabel setState: defaultUseCompactLabel?NSOnState:NSOffState];
@@ -253,11 +246,9 @@ static NSString *NoHandler = @"<No Handler>";
     [refreshRate setIntValue: defaultRefreshRate];
 	[wordChars setStringValue: ([defaultWordChars length] > 0)?defaultWordChars:@""];	
 	[quitWhenAllWindowsClosed setState: defaultQuitWhenAllWindowsClosed?NSOnState:NSOffState];
-	[checkUpdate setState: defaultCheckUpdate?NSOnState:NSOffState];
 	[cursorType selectCellWithTag:defaultCursorType];
 	[useBorder setState: defaultUseBorder?NSOnState:NSOffState];
 	[hideScrollbar setState: defaultHideScrollbar?NSOnState:NSOffState];
-	[checkTestRelease setState: defaultCheckTestRelease?NSOnState:NSOffState];
 	
 	[self showWindow: self];
 	[[self window] setLevel:NSNormalWindowLevel];
@@ -296,7 +287,6 @@ static NSString *NoHandler = @"<No Handler>";
         [onlyWhenMoreTabs setEnabled: defaultPromptOnClose];
 		defaultFocusFollowsMouse = ([focusFollowsMouse state] == NSOnState);
         defaultEnableBonjour = ([enableBonjour state] == NSOnState);
-        defaultEnableGrowl = ([enableGrowl state] == NSOnState);
         defaultCmdSelection = ([cmdSelection state] == NSOnState);
         defaultMaxVertically = ([maxVertically state] == NSOnState);
         defaultOpenBookmark = ([openBookmark state] == NSOnState);
@@ -304,9 +294,6 @@ static NSString *NoHandler = @"<No Handler>";
         [defaultWordChars release];
         defaultWordChars = [[wordChars stringValue] retain];
         defaultQuitWhenAllWindowsClosed = ([quitWhenAllWindowsClosed state] == NSOnState);
-        defaultCheckUpdate = ([checkUpdate state] == NSOnState);
-        
-		defaultCheckTestRelease = ([checkTestRelease state] == NSOnState);
 	}
 }
 
@@ -392,11 +379,6 @@ static NSString *NoHandler = @"<No Handler>";
 	return (defaultEnableBonjour);
 }
 
-- (BOOL) enableGrowl
-{
-	return (defaultEnableGrowl);
-}
-
 - (BOOL) cmdSelection
 {
 	return (defaultCmdSelection);
@@ -442,11 +424,6 @@ static NSString *NoHandler = @"<No Handler>";
 - (BOOL) hideScrollbar
 {
 	return defaultHideScrollbar;
-}
-
-- (BOOL) checkTestRelease
-{
-	return defaultCheckTestRelease;
 }
 
 - (BOOL) quitWhenAllWindowsClosed
